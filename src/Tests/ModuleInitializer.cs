@@ -3,6 +3,8 @@
     [ModuleInitializer]
     public static void Initialize()
     {
+        VerifierSettings.AddExtraSettings(_ => _.OmitTrailingIndentSpace = true);
+
         #region scrubbers
 
         // remove some noise from the html snapshot
